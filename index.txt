@@ -10,4 +10,5 @@ Practica de como crear un repositorio, ramas, un primer commit y aprender a usar
 Semana 3 sesión 2
 
 Hola mundo
-jjj
+
+Libra, aries, capricornio, aries, cancer, sagitario
