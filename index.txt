@@ -8,3 +8,5 @@ Rodriguez Benavides Luis Mauricio
 Practica de como crear un repositorio, ramas, un primer commit y aprender a usar los comandos de github
 
 Semana 3 sesión 2
+
+Hola mundo
